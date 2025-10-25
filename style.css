@@ -1,0 +1,210 @@
+/*Reset some basic elements */
+body, h1, h2, h3, p, table, ul, li {
+    margin: 0;
+    padding: 0;
+    font-family:Arial, sans-serif;
+
+}
+/*Body background and general styling*/
+body {
+    background-color:#f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+
+}
+
+/*===================================Header Styling===================================*/
+header {
+    background-color: #003366;
+    color:white;
+    padding: 10px 0;
+    text-align:center;
+    
+}
+
+header h1 {
+    font-size: 2.5em;
+
+}
+
+
+
+header nav ul {
+    list-style-type:none;
+    display: flex;
+    justify-content:center;
+    padding:0;
+}
+header nav ul li {
+    display:inline;
+    margin: 0 10px;
+
+}
+
+header nav ul li a {
+    color:white;
+    text-decoration:none;
+    font-size:1.2em;
+
+}
+/*=======================================================================================*/
+
+/*===================================Section styling===================================*/
+section {
+    margin:20px 0;
+}
+
+/*===================================table styling===================================*/
+table {
+    width:100%;
+    border-collapse: collapse;
+    margin-top:20px;
+
+}
+table,th,td {
+    border:1px solid #ddd;
+
+}
+
+th,td {
+    padding: 8px;
+    text-align:left;
+}
+
+/*===================================Form styling===================================*/
+form input, form textarea,form button {
+    padding:10px;
+    margin:10px 0;
+    width: 100%;
+    max-width:300px;
+
+
+}
+
+form button {
+    background-color:#003366;
+    color:white;
+    border:none;
+    cursor:pointer;
+
+}
+form button:hover {
+    background-color: #0055a5 ; 
+
+}
+
+/*===================================Footer styling=================================== */
+footer { 
+    text-align:center;
+    padding:10px;
+    background-color: #003366; 
+    color:white;
+}
+/*=======================================================================================*/
+
+/* ===================================SOCIAL MEDIA AND CONTACT SECTION STYLES=================================== */
+#social-media-contact {
+    margin-top: 30px;
+}
+
+.social-item {
+    margin-bottom: 15px;
+}
+
+.contact-item h3 {
+    color: rgb(0, 0, 0);
+}
+
+.contact-item a {
+    color: lightgrey;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+/* =============================CONTACT US WRAPPER================================================================================================*/
+.contact-form-wrapper {
+    background-color: rgb(185, 183, 183); /*grey background for the panel*/
+    padding: 20px; /*Padding around the form*/
+    margin-top: 20px; /*Space from previous section*/
+    width: 100%;
+    max-width:600px;
+    margin-left:auto; /*Centre teh panel horizontally*/
+    margin-right: auto;
+    border-radius:10px;
+    color:black;
+
+}
+.contact-form-wrapper form{
+    display:flex;
+    flex-direction:column; /*stacks form elements vertically*/
+    gap: 15px; /*space between form elements*/
+
+}
+.contact-form-wrapper form label{
+font-size:1.1em;
+margin-bottom:5px;
+}
+.contact-form-wrapper input,.contact-form-wrapper form textarea,.contact-form-wrapper form button {
+    padding: 12px;
+    font-size:1em; /*Ensure text size is consistent*/
+    border:2px solid #000000;
+    border-radius: 5px;
+}
+.contact-form-wrapper form button {
+    background-color:#003366;
+    color: rgb(255, 255, 255);
+    cursor:pointer;
+    border: none; /*Removeborder*/
+    transition:background-color 0.3 ease;
+}
+
+/*Hover effect for the button*/
+.contact-form-wrapper form button:hover {
+    background-color: #0055a5; /*change button on hover*/
+
+}
+/*Textarea styling */
+.contact-form-wrapper form textarea {
+    resize:vertical /*Allow for resizing*/
+
+}
+/*This makes the design responsive for mobile users*/
+@media screen and (max-width:768px) {
+    .contact-form-wrapper {
+        padding: 15px;
+    }
+    .contact-form-wrapper form {
+        gap: 10px;
+    }
+}
+/*---------------------------------------------------------------------------------------------*/
+/*---- Checkbox*
+/* Style the checkbox and label to appear inline */
+.checkbox-label {
+    display: flex;
+    align-items: center;  /* Vertically center the checkbox with the text */
+    gap: 10px;            /* Add a little space between the checkbox and the text */
+}
+
+/* Ensure the checkbox and label have no extra spacing */
+.checkbox-label input {
+    margin: 0;            /* Remove default margin */
+    width: auto;          /* Let the checkbox take up only as much space as it needs */
+    height: auto;         /* Adjust height to default size */
+}
+
+/* Adjust the form button to eliminate space between the checkbox and button */
+form button {
+    margin-top: 10px;     /* Adds a little spacing between the form fields and the button */
+}
+/*========================================================================================================================================*/
+/* RESPONSIVE DESIGN: MAKES WEBPAGE RESPONSIVE TO DIFFERENT SIZE SCREENS*/
+@media screen and (max-width: 768px) {
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
